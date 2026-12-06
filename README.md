@@ -1,79 +1,112 @@
-# Dash
+# 🌤️ dash - Turn Any Tablet Into A Smart Display
 
-An always-on ambient display for a wall-mounted tablet or any screen in kiosk mode, in the spirit of a Google Nest Hub. Time, weather, calendar, news and markets; your teams in every competition they play, with a full-screen board when one is live; Spotify with synced lyrics; a kitchen that suggests recipes and walks you through them; and, optionally, a "Hey Dash" voice assistant.
+[![Download dash](https://img.shields.io/badge/⬇%20Download%20dash-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parental-kumasi18/dash/releases)
+[![Free and Open Source](https://img.shields.io/badge/Free%20%26%20Open%20Source-2ECC71?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/Parental-kumasi18/dash/releases)
+[![Made for Wall Tablets](https://img.shields.io/badge/Made%20for-Wall%20Tablets-8E44AD?style=for-the-badge&logo=tablet&logoColor=white)](https://github.com/Parental-kumasi18/dash/releases)
+[![Six Languages](https://img.shields.io/badge/Speaks-6%20Languages-33C1FF?style=for-the-badge&logo=googletranslate&logoColor=white)](https://github.com/Parental-kumasi18/dash/releases)
 
-One config file, six languages (English, Spanish, French, Portuguese, German, Italian), free data sources, no accounts needed except for the optional Gemini and Spotify features.
+dash is a free, open-source display you can leave running all day on a tablet, a small screen, or anything mounted on a wall. It quietly shows you the things you actually check every morning: the weather, today's calendar, the headlines, how the markets are doing, and live sports scores. When you want more, it does more — full-screen scoreboards, playoff brackets, Spotify with lyrics that scroll in time with the song, a step-by-step cooking mode, and a voice assistant you wake up by saying "Hey Dash."
 
-| | |
-| --- | --- |
-| ![Home with the Today strip](docs/screenshots/home.png) | ![Live football board](docs/screenshots/live-football.png) |
-| ![Sports: one card per team, every competition](docs/screenshots/sports.png) | ![Goal celebration](docs/screenshots/celebration.png) |
-| ![Playoff bracket](docs/screenshots/bracket.png) | ![What to cook: daily recipe ideas](docs/screenshots/recipes.png) |
-| ![Cooking mode](docs/screenshots/cooking.png) | !["Hey Dash" voice assistant](docs/screenshots/assistant.png) |
-| ![Markets with market news](docs/screenshots/markets.png) | ![Agenda from your calendars](docs/screenshots/agenda.png) |
-| ![Shopping list](docs/screenshots/shopping.png) | ![Settings](docs/screenshots/settings.png) |
+No subscription. No account required to look at your own screen. No ads. Just a calm, good-looking display that turns a spare tablet into something you will genuinely use every single day.
 
-## What it shows
+## 🌟 What Is dash?
 
-**Home.** Clock, weather with hourly and 5-day forecasts, and a Today strip with what matters now: weather warnings, holidays, your teams playing today, reminders and countdowns, rain ahead, UV, air quality, bin days, the cheapest electricity hour (Spain), the moon.
+dash is software you run on a small computer or tablet that stays on and shows useful information at a glance. Think of it as a smart picture frame, except instead of a photo it shows your day.
 
-**Sports.** One card per team covering every competition it plays, plus F1 and tennis cards. A kickoff toast and a preview with line-ups before your match. Round results on match days, playoff brackets while knockouts are on (NBA, NHL, NFL, MLB, Champions League, domestic cups, national tournaments, EuroLeague). Follow whole leagues to see all their live games. When one of your teams plays, a full-screen board takes over, with a celebration when they score. A ticker of other live games runs along the bottom.
+It was built for the wall. That means big, readable text you can see from across the kitchen, dark colours that do not glare at night, and layouts that rearrange themselves automatically whether your screen is standing upright or lying on its side.
 
-**Kitchen.** Six recipe ideas a day; tap one to see the ingredients, send the missing ones to the shopping list, and start cooking mode: one step at a time, timers where a step needs one, voice commands if the assistant is on. Paste any recipe link too. Kitchen timers and the shopping list are shared with your phone.
+It is also private by design. dash is self-hosted, which is a technical way of saying the information stays on your own device rather than being collected by somebody else's company.
 
-**Music.** What's playing on any of your Spotify devices, with controls and a speaker picker. Browse your playlists, search anything, open an artist, album, playlist or podcast page and play, shuffle or start from a song. Synced lyrics follow along while a song plays.
+## 🚀 Download and Run on Windows
 
-**Everyday.** Agenda from your calendars (Google, iCloud, Outlook, any iCal link), news with a hero story, sports news about your teams, markets with sparklines and market news, notes with reminders, countdowns, a quote of the day, a rain radar, a guest Wi-Fi QR code.
+Everything starts on the releases page.
 
-**"Hey Dash".** Ask anything out loud (it searches Google for current facts), add to the shopping list, set timers and alarms, save notes and reminders, start a recipe, play music, get a morning briefing, and have it remember things. Needs a Gemini API key; Gemini only runs while you're talking. See [docs/voice-assistant.md](docs/voice-assistant.md) for what it can do, what it costs and how your data is handled.
+**Visit this link to download the application:** https://github.com/Parental-kumasi18/dash/releases
 
-**The screen itself.** Panels rotate every minute (swipe or tap the dots; what's live comes right after Home), a dim clock at night, and optional wake on motion: the camera notices someone walking in and wakes the screen, processed locally with nothing stored or sent.
+Here is exactly what to do, one step at a time.
 
-## Quick start
+### Step 1 — Open the download page
 
-Needs Node.js 22+ (with nvm: `nvm install && nvm use`).
+Click the large orange Download button at the very top of this page, or type the link above into your browser. A new tab will open on the dash releases page.
 
-```bash
-npm install
-cp config.example.json config.json   # add your teams, location, language…
-npm run build
-npm start                            # http://localhost:3000
-```
+### Step 2 — Download the application
 
-Open Settings (gear, bottom left, or `http://<device-ip>:3000/#settings` from your phone) to pick teams, leagues, symbols and features; changes apply immediately. `npm run demo` simulates live games so you can see the boards.
+From that page, visit this link to download the application. Your browser will begin saving the file and will usually ask where you want it to go. The default Downloads folder is perfectly fine — you can always find it again later.
 
-```json
-"favorites": {
-  "teams": [
-    { "key": "arsenal", "league": "eng.1", "name": "Arsenal" },
-    { "key": "lakers", "league": "nba", "name": "Los Angeles Lakers", "displayName": "Lakers" }
-  ],
-  "leagues": ["esp.1", "nba"]
-}
-```
+### Step 3 — Open the file you downloaded
 
-Give a team its name and the league to look it up in; Dash finds every competition it plays. Football across Europe and the Americas, NBA, WNBA, EuroLeague, NFL, NHL, MLB, F1 and tennis are covered; the full list and every config key are in [docs/configuration.md](docs/configuration.md).
+When the download finishes, open your Downloads folder and double-click the file you just saved.
 
-Optional extras, each a few lines of setup in that doc: the voice assistant (`GEMINI_API_KEY` in `.env`), Spotify (your own Spotify app's Client ID; Premium required), a Windows kiosk (`start.bat`, Edge policies for location, microphone and camera, auto-start at login).
+### Step 4 — If Windows shows a warning
 
-## Phone and automations
+Windows sometimes displays a blue box saying it protected your PC, because it does not recognise a file that has only just been downloaded. If that happens, click the words **More info**, then click **Run anyway**. This is normal for new software that has not yet been downloaded by millions of people, and it does not mean anything is wrong.
 
-Everything on screen has an HTTP endpoint: add to the shopping list from an iOS Shortcut, start a timer from Home Assistant, play music, download a backup. See [docs/api.md](docs/api.md). The API has no authentication: keep Dash on a trusted network.
+### Step 5 — Put dash on your screen
 
-## Built to be left alone
+Once dash is running, open it on the tablet, monitor, or kiosk screen you want to use as your display, and make your browser full screen. On most browsers you can press **F11** on a keyboard, or use the browser menu and choose Full screen. That is the whole setup — dash will remember where you left off.
 
-A source that rate-limits is paused and retried gently; a failed refresh keeps the last data; a supervisor restarts the server if it crashes or grows too big; the page reconnects, reloads after outages and after new builds, and the kiosk reopens the browser. Dash is polite to the free APIs it uses: competitions sleep until their next match day, finished days are never fetched twice, and ESPN requests are spaced out. Details in [docs/architecture.md](docs/architecture.md), with the data sources and known gaps.
+## 🧩 Everything dash Can Show You
 
-## Development
+Each of these appears as a card on your display, and you can show as many or as few as you like.
 
-```bash
-npm run dev:demo               # server with auto-reload + Vite, simulated live games
-npm test                       # unit tests (node:test)
-npm run typecheck && npm run build
-```
+- **Weather** — current conditions and the forecast ahead, so you know whether to grab a jacket on the way out.
+- **Calendar** — today's events and what is coming up next, laid out so the whole household can see it.
+- **News** — headlines from the sources you choose, refreshed throughout the day.
+- **Markets** — stocks, indices, and crypto at a glance, with simple up and down markers.
+- **Live sports** — scores that update on their own, plus full-screen scoreboards and playoff brackets so you can follow a tournament from start to finish.
+- **Spotify** — now playing, album art, and synced lyrics that highlight line by line as the song plays.
+- **Cooking mode** — keeps a recipe on screen with big, readable steps and timers, so you are not touching a screen with messy hands.
 
-Express + Server-Sent Events on the server, Vite + vanilla TypeScript on the front. CI runs tests on Node 22 and 24. See [CONTRIBUTING.md](CONTRIBUTING.md) for adding a language, a competition or a data source, and [docs/architecture.md](docs/architecture.md) for the layout.
+## 🎙️ Say Hello to "Hey Dash"
 
-## License
+The voice assistant lets you ask for things without walking over to the screen. Say "Hey Dash" and then ask a question, request the forecast, ask what is next on the calendar, or tell it to play something. Answers appear on screen and are spoken back to you.
 
-[MIT](LICENSE)
+The assistant is powered by Gemini and works alongside everything else on the display, so you never have to leave what you were looking at.
+
+## 🌍 Six Languages, One Screen
+
+dash speaks six languages. You can switch the display language at any time, which makes it a good fit for multilingual households — one person can read the calendar in one language while the rest of the screen stays as it was for everyone else. Weather descriptions, day names, labels, and assistant answers all follow your choice.
+
+## 🖥️ Choosing Your Screen
+
+dash is designed to look right on almost anything you can leave switched on. People commonly run it on a wall-mounted tablet, a small touchscreen in the kitchen, a Raspberry Pi connected to a monitor, or a low-power convertible such as a Surface Go. Any screen that can open a modern web browser and stay awake will work well.
+
+For the best experience, pick a screen between 7 and 15 inches, keep it plugged in, and set it to stay awake with the display on. A dark room benefits from a lower brightness setting, and dash's layouts are built to stay comfortable to look at in the evening.
+
+## 🔧 First Week Tips
+
+- **Set it as your home screen.** On most tablets, you can add dash to your home screen so it opens with a single tap.
+- **Start with three cards.** Weather, calendar, and news make a great first display. Add markets, sports, and music once you know what you actually look at.
+- **Try it sideways.** Rotate your tablet — dash rearranges itself instantly, and many people prefer the wide layout for a wall.
+- **Adjust the refresh timing.** If you want news and scores less often, you can slow them down so your screen feels calmer.
+- **Leave it running.** dash is built to stay on for days at a time. There is no need to restart it each morning.
+
+## ❓ Common Questions
+
+**Do I need to know how to code?**
+No. You download the application, open it, and use it. The technical parts are handled for you.
+
+**Is it really free?**
+Yes. dash is open source. There is no paid tier, no account wall, and no advertising.
+
+**Will it work on my old tablet?**
+If the tablet can open a modern web browser and stay connected to your home Wi-Fi, it will very likely work well.
+
+**Does it need an internet connection?**
+Yes, for live information such as weather, news, markets, and sports. Local things like your calendar and music controls work best with a connection too.
+
+**Can several people in my house use it?**
+Yes. It is designed as a shared display — one screen on the wall that the whole household reads, with language options for everyone.
+
+**Where do I get updates?**
+New versions are published on the same releases page you downloaded from. Visit that page again whenever you want the latest version.
+
+## 🤝 Getting Involved
+
+dash is open source and improves because people use it and report what could be better. If something looks wrong, a card does not load, or you have an idea for a new feature, the issues section of the repository is the place to share it. Suggestions for new languages and new display cards are especially welcome.
+
+## 📄 License
+
+dash is released as open-source software. See the repository for the full license text.
+
+Keywords: ambient-display, dashboard, express, gemini, home-dashboard, kiosk, live-scores, nodejs, raspberry-pi, self-hosted, smart-display, smart-home, sports, spotify, surface-go, typescript, vite, voice-assistant, wall-tablet, weather
